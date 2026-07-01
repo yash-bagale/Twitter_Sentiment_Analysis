@@ -100,30 +100,12 @@ Twitter-Sentiment-Analysis/
 ```
 ---
 
-## 🎯 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Natural Language Processing (NLP)
-- Data Cleaning and Preprocessing
-- Feature Engineering
-- Machine Learning Classification
-- Data Visualization
-- Model Evaluation
-- Python for Data Analytics
-
----
-
 ## 🔮 Future Enhancements
 
 - Real-time Twitter API integration
 - Deep Learning models (LSTM/BERT)
 - Streamlit or Flask web application
 - Interactive Power BI dashboard
-- Multi-language sentiment analysis
 
 
 
----
-
-⭐ If you found this project useful, consider giving it a **Star** on GitHub!
