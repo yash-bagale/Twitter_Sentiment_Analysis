@@ -107,5 +107,20 @@ Twitter-Sentiment-Analysis/
 - Streamlit or Flask web application
 - Interactive Power BI dashboard
 
+## Batch Prediction API
+
+Use `POST /predict-batch` when you already have reviewed tweet text from a CSV, TweetClaw/OpenClaw source workflow, or other export and want one API call for many rows.
+
+```json
+{
+  "texts": [
+    "The launch went smoothly today.",
+    "Support has been slow this week."
+  ]
+}
+```
+
+The response includes the number of processed rows plus each text, sentiment, and short summary.
+
 
 
